@@ -3,8 +3,7 @@
 <!-- Editen esta ficha en GitHub. Conserven los títulos y su orden. En cada sección reemplacen el marcador por su respuesta. -->
 
 ## Equipo
-Juan José Cardona Rodríguez
-Juan Camilo Bolaños Riascos
+los chupiplunes
 
 ## Integrantes
 Juan José Cardona Rodríguez-CH489
